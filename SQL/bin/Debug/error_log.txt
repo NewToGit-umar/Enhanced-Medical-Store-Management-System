@@ -1,0 +1,48 @@
+3/24/2025 6:08:23 PM - Error in IncreaseStock: Oracle.DataAccess.Client.OracleException ORA-00904: "MED_ID": invalid identifier    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteReader(Boolean requery, Boolean fillRequest, CommandBehavior behavior)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteReader()
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteScalar()
+   at SQL.Add_Medicine.button_increase_Click_1(Object sender, EventArgs e) in D:\Setup Files\Oracle\SQL\Add_Medicine.cs:line 164
+3/24/2025 6:10:12 PM - Error in AddMedicine: Oracle.DataAccess.Client.OracleException ORA-00904: "MED_ID": invalid identifier    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteReader(Boolean requery, Boolean fillRequest, CommandBehavior behavior)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteReader()
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteScalar()
+   at SQL.Add_Medicine.button_add_Click_1(Object sender, EventArgs e) in D:\Setup Files\Oracle\SQL\Add_Medicine.cs:line 96
+3/24/2025 9:11:21 PM - Error in IncreaseStock: Oracle.DataAccess.Client.OracleException ORA-00904: "MED_ID": invalid identifier    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_increase_Click_1(Object sender, EventArgs e) in D:\Setup Files\Oracle\SQL\Add_Medicine.cs:line 183
+3/24/2025 9:12:18 PM - Error in IncreaseStock: Oracle.DataAccess.Client.OracleException ORA-00904: "MED_ID": invalid identifier    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_increase_Click_1(Object sender, EventArgs e) in D:\Setup Files\Oracle\SQL\Add_Medicine.cs:line 183
+4/23/2025 5:34:39 PM - Error in IncreaseStock: Oracle.DataAccess.Client.OracleException ORA-01722: invalid number    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Update_Medicine.btn_update_Click(Object sender, EventArgs e) in D:\BSCS\2nd Semester\DataBase\Oracle\SQL\Update_Medicine.cs:line 84
+5/28/2025 5:20:14 PM - Error in AddMedicine: Oracle.DataAccess.Client.OracleException ORA-04098: trigger 'PHARMACY.BI_MEDICINES' is invalid and failed re-validation    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_add_Click_1(Object sender, EventArgs e) in D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\Add_Medicine.cs:line 107
+25/09/2025 6:17:42 am - Error in AddMedicine: Oracle.DataAccess.Client.OracleException ORA-04098: trigger 'PHARMACY.BI_MEDICINES' is invalid and failed re-validation    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_add_Click_1(Object sender, EventArgs e) in D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\Add_Medicine.cs:line 107
+25/09/2025 6:35:15 am - Error in AddMedicine: Oracle.DataAccess.Client.OracleException ORA-04098: trigger 'PHARMACY.BI_MEDICINES' is invalid and failed re-validation    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_add_Click_1(Object sender, EventArgs e) in D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\Add_Medicine.cs:line 107
+25/09/2025 6:51:17 am - Error in AddMedicine: Oracle.DataAccess.Client.OracleException ORA-04098: trigger 'PHARMACY.BI_MEDICINES' is invalid and failed re-validation    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_add_Click_1(Object sender, EventArgs e) in D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\Add_Medicine.cs:line 107
+25/09/2025 6:55:48 am - Error in AddMedicine: Oracle.DataAccess.Client.OracleException ORA-04098: trigger 'PHARMACY.BI_MEDICINES' is invalid and failed re-validation    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_add_Click_1(Object sender, EventArgs e) in D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\Add_Medicine.cs:line 104
+25/09/2025 7:00:01 am - Error in AddMedicine: Oracle.DataAccess.Client.OracleException ORA-04098: trigger 'PHARMACY.BI_MEDICINES' is invalid and failed re-validation    at Oracle.DataAccess.Client.OracleException.HandleErrorHelper(Int32 errCode, OracleConnection conn, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, String procedure, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleException.HandleError(Int32 errCode, OracleConnection conn, String procedure, IntPtr opsErrCtx, OpoSqlValCtx* pOpoSqlValCtx, Object src, Boolean bCheck)
+   at Oracle.DataAccess.Client.OracleCommand.ExecuteNonQuery()
+   at SQL.Add_Medicine.button_add_Click_1(Object sender, EventArgs e) in D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\Add_Medicine.cs:line 104

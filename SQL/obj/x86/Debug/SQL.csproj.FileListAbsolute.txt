@@ -1,0 +1,228 @@
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\bin\Debug\SQL.exe
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\bin\Debug\SQL.pdb
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\obj\x86\Debug\SQL.Form1.resources
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\obj\x86\Debug\SQL.exe
+c:\users\kiswa\documents\visual studio 2010\Projects\SQL\SQL\obj\x86\Debug\SQL.pdb
+C:\Users\Kiswa\Documents\Visual Studio 2010\Projects\SQL\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\SQL\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\SQL\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\SQL\SQL\obj\x86\Debug\SQL.pdb
+E:\UET Courses\SQL\SQL\bin\Debug\SQL.exe
+E:\UET Courses\SQL\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\SQL\SQL\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\UET Courses\SQL\SQL\obj\x86\Debug\SQL.Form1.resources
+E:\UET Courses\SQL\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+E:\UET Courses\SQL\SQL\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\UET Courses\SQL\SQL\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.pdb
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\bin\Debug\SQL.exe
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.Form1.resources
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\UET Courses\Previous Courses\DataBase\SQL\SQL\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\UET Courses\DataBase\SQL\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.pdb
+E:\UET Courses\DataBase\SQL\SQL\bin\Debug\SQL.exe
+E:\UET Courses\DataBase\SQL\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\DataBase\SQL\SQL\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\UET Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.Form1.resources
+E:\UET Courses\DataBase\SQL\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+E:\UET Courses\DataBase\SQL\SQL\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\UET Courses\DataBase\SQL\SQL\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\Kiswa\Desktop\SQL\SQL\bin\Debug\SQL.exe.config
+C:\Users\Kiswa\Desktop\SQL\SQL\obj\x86\Debug\SQL.exe
+C:\Users\Kiswa\Desktop\SQL\SQL\obj\x86\Debug\SQL.pdb
+C:\Users\Kiswa\Desktop\SQL\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+C:\Users\Kiswa\Desktop\SQL\SQL\bin\Debug\SQL.exe
+C:\Users\Kiswa\Desktop\SQL\SQL\bin\Debug\SQL.pdb
+C:\Users\Kiswa\Desktop\SQL\SQL\obj\x86\Debug\SQL.Form1.resources
+C:\Users\Kiswa\Desktop\SQL\SQL\obj\x86\Debug\SQL.Form2.resources
+C:\Users\Kiswa\Desktop\SQL\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+C:\Users\Kiswa\Desktop\SQL\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+C:\Users\Kiswa\Desktop\Oracle\SQL\bin\Debug\SQL.exe.config
+C:\Users\Kiswa\Desktop\Oracle\SQL\obj\x86\Debug\SQL.exe
+C:\Users\Kiswa\Desktop\Oracle\SQL\obj\x86\Debug\SQL.pdb
+C:\Users\Kiswa\Desktop\Oracle\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+C:\Users\Kiswa\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+C:\Users\Kiswa\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+C:\Users\Kiswa\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+C:\Users\Kiswa\Desktop\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+C:\Users\Kiswa\Desktop\Oracle\SQL\bin\Debug\SQL.exe
+C:\Users\Kiswa\Desktop\Oracle\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\DataBase\Oracle\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\DataBase\Oracle\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\DataBase\Oracle\SQL\obj\x86\Debug\SQL.pdb
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.pdb
+C:\Users\ads\Desktop\Oracle\SQL\bin\Debug\SQL.exe.config
+C:\Users\ads\Desktop\Oracle\SQL\obj\x86\Debug\SQL.exe
+C:\Users\ads\Desktop\Oracle\SQL\obj\x86\Debug\SQL.pdb
+C:\Users\ads\Desktop\Oracle\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+C:\Users\ads\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+C:\Users\ads\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+C:\Users\ads\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+C:\Users\ads\Desktop\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+C:\Users\ads\Desktop\Oracle\SQL\bin\Debug\SQL.exe
+C:\Users\ads\Desktop\Oracle\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+E:\UET Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+E:\UET Courses\Previous Courses\DataBase\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\Previous Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\Previous Courses\DataBase\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.pdb
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.pdb
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+E:\UET Courses\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe.config
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.exe
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.pdb
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.pdb
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+E:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+C:\Users\CS\Desktop\Oracle\SQL\bin\Debug\SQL.exe.config
+C:\Users\CS\Desktop\Oracle\SQL\obj\x86\Debug\SQL.exe
+C:\Users\CS\Desktop\Oracle\SQL\obj\x86\Debug\SQL.pdb
+C:\Users\CS\Desktop\Oracle\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+C:\Users\CS\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+C:\Users\CS\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+C:\Users\CS\Desktop\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+C:\Users\CS\Desktop\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+C:\Users\CS\Desktop\Oracle\SQL\bin\Debug\SQL.exe
+C:\Users\CS\Desktop\Oracle\SQL\bin\Debug\SQL.pdb
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe.config
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.exe
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.pdb
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.exe
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\bin\Debug\SQL.pdb
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csprojResolveAssemblyReference.cache
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+D:\UET Courses\Database Systems\DB Lab New\Oracle Codes\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.Cache
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.csproj.AssemblyReference.cache
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.cache
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.csproj.CoreCompileInputs.cache
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.exe
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.pdb
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Add_Medicine.resources
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Login.resources
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Purchase_Medicines.resources
+D:\Setup Files\Oracle\SQL\bin\Debug\SQL.exe.config
+D:\Setup Files\Oracle\SQL\bin\Debug\SQL.exe
+D:\Setup Files\Oracle\SQL\bin\Debug\SQL.pdb
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.csproj.Up2Date
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Signup.resources
+D:\Setup Files\Oracle\SQL\bin\Debug\SQL.exe.manifest
+D:\Setup Files\Oracle\SQL\bin\Debug\SQL.application
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.exe.manifest
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.application
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.History.resources
+D:\Setup Files\Oracle\SQL\obj\x86\Debug\SQL.Book_issue_tracker.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.csproj.AssemblyReference.cache
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.exe
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.pdb
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\bin\Debug\SQL.exe.config
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\bin\Debug\SQL.exe.manifest
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\bin\Debug\SQL.application
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\bin\Debug\SQL.exe
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\bin\Debug\SQL.pdb
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Add_Medicine.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Signup.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.History.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Login.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Purchase_Medicines.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.cache
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.csproj.CoreCompileInputs.cache
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.exe.manifest
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.application
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.csproj.Up2Date
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Admin_Use.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Update_Medicine.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Delete_Medicine.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.All_Users.resources
+D:\BSCS\2nd Semester\DataBase\Oracle\SQL\obj\x86\Debug\SQL.Delete_User.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.exe.config
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.exe.manifest
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.application
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.exe
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.pdb
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.AssemblyReference.cache
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Add_Medicine.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Admin_Use.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.All_Users.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Delete_Medicine.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Delete_User.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Signup.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.History.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Login.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Purchase_Medicines.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Update_Medicine.resources
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.cache
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.CoreCompileInputs.cache
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.exe.manifest
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.application
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.Up2Date
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.exe
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.pdb
+D:\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.exe.config
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.exe.config
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.exe.manifest
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.application
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.exe
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\bin\Debug\SQL.pdb
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.AssemblyReference.cache
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.exe.config
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Add_Medicine.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Admin_Use.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.All_Users.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Delete_Medicine.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Delete_User.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Form1.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Form2.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Signup.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.History.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Login.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Properties.Resources.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Purchase_Medicines.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.Update_Medicine.resources
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.GenerateResource.cache
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.CoreCompileInputs.cache
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.exe.manifest
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.application
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.csproj.Up2Date
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.exe
+D:\Others\FC\BSCS\2nd Semester\DataBase\Pharmacy Management System\Oracle\SQL\obj\x86\Debug\SQL.pdb
